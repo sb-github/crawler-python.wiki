@@ -1,4 +1,5 @@
 ![](https://github.com/sb-github/resources/blob/master/crawler.png)
+
 **Crawler** works in the following way:
 
 1. **Extractor** calls **Crawler** through the **API Model**.
