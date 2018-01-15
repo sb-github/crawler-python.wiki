@@ -1,4 +1,4 @@
-![](https://github.com/sb-github/resources/blob/master/crawler.png)
+![](https://github.com/sb-github/crawler-python/blob/develop/src/wiki/images/crawler.png)
 
 **Crawler** works in the following way:
 
